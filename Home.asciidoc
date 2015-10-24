@@ -1,0 +1,45 @@
+Welcome to the HDslider wiki!
+
+
+Check for text.html find how to implements the HDslider.
+
+1.Add require file;
+
+`<link rel="stylesheet" href="css/HDslider.css">`
+
+`<script src="js/HDslider.js"></script>`
+
+2. Add require slider elements
+
+         <div id="slider_box" >
+			<div id="slide_closetage">
+			X
+			</div>
+				<div class="preload-images ">
+					<div class="algincenter_container">
+						<img class="slide_active" src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRA8BjRZ6KR1BqJhmm6ppG6TtVKI523wXiT04I4f45uluDXz4OI"/>
+					<img class="" src="http://hdwallpapers-download.com/wp-content/uploads/2014/05/Amazing-Beach-Wallpaper-04.jpg"/>
+					<img  src="http://hdwallpapers-download.com/wp-content/uploads/2014/05/Nice-Beach-Wallpaper-06.jpg" />
+						<img src="http://fbiws.com/images/gallery/1360272080-werqewrqg.jpg.jpg"/>
+						<img src="http://fbiws.com/images/gallery/1360272066-wedfadsse.jpg.jpg">
+					</div>
+				</div>
+			<div id="slide_left_arrow">&Lt;</div>
+			<div id="slide_right_arrow">&Gt; </div>
+				</div>
+
+3.  Set a elements to toggle the slider.
+
+     <div  id="box">
+       show slide
+         </div> 
+
+4. Initialize the HDslider
+
+  ` $(document).ready(function() {	`
+		`$.HDSlider.init($('#box'));`
+		`});`
+
+5. Enjoy!
+
+
